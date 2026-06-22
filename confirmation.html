@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reservation Confirmed</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        DineReserve
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+    </ul>
+
+</nav>
+
+<!-- CONFIRMATION -->
+
+<section class="confirmation">
+
+    <div class="confirm-box">
+
+        <i class="fas fa-circle-check"></i>
+
+        <h1>Reservation Confirmed!</h1>
+
+        <p>
+            Your booking has been successfully completed.
+        </p>
+
+        <br>
+
+        <div id="reservationDetails">
+
+        </div>
+
+        <br>
+
+        <button class="btn"
+        onclick="goHome()">
+            Back To Home
+        </button>
+
+    </div>
+
+</section>
+
+<script src="app.js"></script>
+
+<script>
+
+function goHome(){
+
+    localStorage.removeItem("selectedTable");
+
+    window.location.href =
+    "index.html";
+
+}
+
+</script>
+
+</body>
+</html>

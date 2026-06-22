@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DineReserve | Restaurant Reservation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+    <div class="logo">
+        DineReserve
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="admin.html">Admin</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Reserve Your Perfect Table</h1>
+
+        <p>
+            Discover top restaurants and reserve instantly.
+        </p>
+
+        <a href="#restaurants" class="btn">
+            Book Now
+        </a>
+    </div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-section">
+
+    <h2>Find Restaurants</h2>
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search restaurant...">
+
+</section>
+
+<!-- Restaurant Cards -->
+
+<section id="restaurants" class="restaurant-container">
+
+    <div class="restaurant-card">
+
+        <img src="restraunt1.jpg" alt="restraunt1">
+
+        <div class="card-content">
+
+            <h3>Royal Dining</h3>
+
+            <p>Italian Cuisine</p>
+
+          
+
+            <button onclick="bookRestaurant('Royal Dining')">
+                Reserve Table
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="restaurant-card">
+
+        <img src="restraunt2.jpg" alt="restraunt 2">
+
+        <div class="card-content">
+
+            <h3> Ocean Grill</h3>
+
+            <p> Seafood</p>
+
+     
+
+            <button onclick="bookRestaurant('Spice Garden')">
+                Reserve Table
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="restaurant-card">
+
+        <img src= "restraunt3.jpg"alt="restraunt3">
+
+        <div class="card-content">
+
+            <h3>Spice Garden</h3>
+
+            <p>Indian Cuisine</p>
+
+     
+
+            <button onclick="bookRestaurant('Ocean Grill')">
+                Reserve Table
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+
+<section class="features">
+
+    <div class="feature">
+        <i class="fas fa-calendar-check"></i>
+        <h3>Easy Booking</h3>
+    </div>
+
+    <div class="feature">
+        <i class="fas fa-chair"></i>
+        <h3>Choose Table</h3>
+    </div>
+
+    <div class="feature">
+        <i class="fas fa-star"></i>
+        <h3>Loyalty Rewards</h3>
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>DineReserve</h3>
+
+    <p>
+        Smart Restaurant Reservation Platform
+    </p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

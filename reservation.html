@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Table Reservation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        DineReserve
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Reservation</a></li>
+    </ul>
+
+</nav>
+
+<!-- RESERVATION SECTION -->
+
+<section class="reservation-section">
+
+    <div class="reservation-container">
+
+        <!-- FORM -->
+
+        <div class="form-box">
+
+            <h2 id="restaurantTitle">
+                Restaurant Reservation
+            </h2>
+
+            <form id="reservationForm">
+
+                <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+                <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required>
+
+                <input
+                type="date"
+                id="date"
+                required>
+
+                <select id="time" required>
+                    <option value="">
+                        Select Time Slot
+                    </option>
+
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>6:00 PM</option>
+                    <option>7:00 PM</option>
+                    <option>8:00 PM</option>
+                    <option>9:00 PM</option>
+                </select>
+
+                <input
+                type="number"
+                id="guests"
+                min="1"
+                max="20"
+                placeholder="Number of Guests"
+                required>
+
+                <!-- OCCASION -->
+
+                <select
+                id="occasion"
+                onchange="showOccasionMessage()">
+
+                    <option value="">
+                        Special Occasion
+                    </option>
+
+                    <option value="Birthday">
+                        Birthday
+                    </option>
+
+                    <option value="Anniversary">
+                        Anniversary
+                    </option>
+
+                    <option value="Engagement">
+                        Engagement
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+                <div id="occasionMessage"></div>
+
+                <!-- PRE ORDER -->
+
+                <select
+                id="preorder"
+                onchange="calculatePreOrder()">
+
+                    <option value="">
+                        Pre-Order Menu
+                    </option>
+
+                    <option value="Pizza">
+                        Pizza
+                    </option>
+
+                    <option value="Pasta">
+                        Pasta
+                    </option>
+
+                    <option value="Burger">
+                        Burger
+                    </option>
+
+                    <option value="Steak">
+                        Steak
+                    </option>
+
+                </select>
+
+                <p id="menuTotal"></p>
+
+                <textarea
+                placeholder="Special Requests">
+                </textarea>
+
+                <button type="submit">
+                    Confirm Reservation
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- TABLE MAP -->
+
+        <div class="table-map">
+
+            <h2>Select Your Table</h2>
+
+            <p>
+                Green = Available |
+                Red = Reserved |
+                Blue = Selected
+            </p>
+
+            <div class="tables">
+
+                <div
+                class="table available"
+                data-table="T1">
+                    T1
+                </div>
+
+                <div
+                class="table available"
+                data-table="T2">
+                    T2
+                </div>
+
+                <div
+                class="table reserved"
+                data-table="T3">
+                    T3
+                </div>
+
+                <div
+                class="table available"
+                data-table="T4">
+                    T4
+                </div>
+
+                <div
+                class="table reserved"
+                data-table="T5">
+                    T5
+                </div>
+
+                <div
+                class="table available"
+                data-table="T6">
+                    T6
+                </div>
+
+            </div>
+
+            <!-- WAITLIST -->
+
+            <div class="waitlist">
+
+                <h3>
+                    No Table Available?
+                </h3>
+
+                <button
+                onclick="joinWaitlist()">
+                    Join Waitlist
+                </button>
+
+            </div>
+
+            <!-- QR CHECK IN -->
+
+            <div class="loyalty">
+
+                <h3>
+                    QR Check-In
+                </h3>
+
+                <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=DineReserve"
+                alt="QR Code">
+
+                <br><br>
+
+                <button
+                onclick="checkInGuest()">
+                    Simulate Check-In
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="review-section">
+
+    <div class="review-box">
+
+        <h2>Leave a Review</h2>
+
+        <form id="reviewForm">
+
+            <textarea
+            id="reviewText"
+            placeholder="Write your review..."
+            required></textarea>
+
+            <button type="submit">
+                Submit Review
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- REVIEWS LIST -->
+
+<section class="review-section">
+
+    <div id="reviewList"></div>
+
+</section>
+
+<script src="app.js"></script>
+<script src="tablemap.js"></script>
+
+</body>
+</html>

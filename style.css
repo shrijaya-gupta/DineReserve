@@ -1,0 +1,508 @@
+
+/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f5f0;
+    color:#333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#1a1a1a;
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#c9a227;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#fff;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#c9a227;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(
+    rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#c9a227;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#a8861f;
+    transform:translateY(-3px);
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-section{
+    padding:50px 10%;
+    text-align:center;
+}
+
+.search-section h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+#searchInput{
+    width:100%;
+    max-width:600px;
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+#searchInput:focus{
+    border-color:#c9a227;
+}
+
+/* =========================
+   RESTAURANTS
+========================= */
+
+.restaurant-container{
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.restaurant-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.restaurant-card:hover{
+    transform:translateY(-10px);
+}
+
+.restaurant-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    margin-bottom:8px;
+}
+
+.card-content button{
+    margin-top:15px;
+    width:100%;
+    border:none;
+    background:#c9a227;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.card-content button:hover{
+    background:#a8861f;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:70px 10%;
+}
+
+.feature{
+    background:white;
+    padding:35px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.feature i{
+    font-size:45px;
+    color:#c9a227;
+    margin-bottom:15px;
+}
+
+.feature h3{
+    font-size:22px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#1a1a1a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+footer h3{
+    color:#c9a227;
+    margin-bottom:10px;
+}
+
+/* =========================
+   RESERVATION PAGE
+========================= */
+
+.reservation-section{
+    padding:60px 10%;
+}
+
+.reservation-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.form-box{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.form-box h2{
+    margin-bottom:20px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.form-box button{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#c9a227;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* =========================
+   TABLE MAP
+========================= */
+
+.table-map{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.tables{
+    display:grid;
+    grid-template-columns:
+    repeat(3,1fr);
+    gap:20px;
+    margin-top:20px;
+}
+
+.table{
+    height:90px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.available{
+    background:#2ecc71;
+}
+
+.reserved{
+    background:#e74c3c;
+    cursor:not-allowed;
+}
+
+.selected{
+    background:#3498db !important;
+}
+
+/* =========================
+   CONFIRMATION PAGE
+========================= */
+
+.confirmation{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.confirm-box{
+    background:white;
+    width:500px;
+    text-align:center;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.confirm-box i{
+    font-size:80px;
+    color:#2ecc71;
+    margin-bottom:20px;
+}
+
+.confirm-box h1{
+    margin-bottom:15px;
+}
+
+/* =========================
+   ADMIN DASHBOARD
+========================= */
+
+.admin-container{
+    padding:50px 8%;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.stat-card h2{
+    color:#c9a227;
+    font-size:36px;
+}
+
+.stat-card p{
+    margin-top:10px;
+}
+
+.chart-container{
+    margin-top:50px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+/* =========================
+   LOYALTY CARD
+========================= */
+
+.loyalty{
+    margin-top:40px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.progress{
+    width:100%;
+    background:#ddd;
+    height:20px;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress-bar{
+    width:85%;
+    height:100%;
+    background:#c9a227;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.review-section{
+    padding:50px 10%;
+}
+
+.review-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.review-box textarea{
+    width:100%;
+    height:120px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.review-box button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    background:#c9a227;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* =========================
+   WAITLIST
+========================= */
+
+.waitlist{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.waitlist button{
+    background:#8b0000;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .reservation-container{
+        grid-template-columns:1fr;
+    }
+
+    .tables{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .confirm-box{
+        width:90%;
+    }
+
+    .nav-links{
+        gap:15px;
+    }
+}

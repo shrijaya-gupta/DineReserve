@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        DineReserve Admin
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+    </ul>
+
+</nav>
+
+<!-- DASHBOARD -->
+
+<div class="admin-container">
+
+    <h1>
+        Restaurant Analytics Dashboard
+    </h1>
+
+    <br>
+
+    <!-- STATS -->
+
+    <div class="stats">
+
+        <div class="stat-card">
+
+            <h2>125</h2>
+
+            <p>Total Reservations</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>45</h2>
+
+            <p>Today's Bookings</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>12</h2>
+
+            <p>Waitlist Guests</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>₹52K</h2>
+
+            <p>Estimated Revenue</p>
+
+        </div>
+
+    </div>
+
+    <!-- LOYALTY -->
+
+    <div class="loyalty">
+
+        <h2>Loyalty Program</h2>
+
+        <br>
+
+        <p>
+            Active Members:
+            <strong>320</strong>
+        </p>
+
+        <div class="progress">
+
+            <div class="progress-bar"></div>
+
+        </div>
+
+        <br>
+
+        <p>
+            85% Monthly Target Achieved
+        </p>
+
+    </div>
+
+    <!-- RESERVATIONS TABLE -->
+
+    <div class="chart-container">
+
+        <h2>
+            Today's Reservations
+        </h2>
+
+        <br>
+
+        <table
+        width="100%"
+        border="1"
+        cellpadding="10">
+
+            <tr>
+
+                <th>Name</th>
+                <th>Table</th>
+                <th>Time</th>
+                <th>Status</th>
+
+            </tr>
+
+            <tr>
+
+                <td>Rahul</td>
+                <td>T1</td>
+                <td>7 PM</td>
+                <td>Confirmed</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Priya</td>
+                <td>T4</td>
+                <td>8 PM</td>
+                <td>Confirmed</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Aman</td>
+                <td>T6</td>
+                <td>9 PM</td>
+                <td>Pending</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- CHARTS -->
+
+    <div class="chart-container">
+
+        <h2>Peak Hour Analysis</h2>
+
+        <canvas id="peakChart"></canvas>
+
+    </div>
+
+    <div class="chart-container">
+
+        <h2>Reservations Trend</h2>
+
+        <canvas id="trendChart"></canvas>
+
+    </div>
+
+    <div class="chart-container">
+
+        <h2>Revenue Distribution</h2>
+
+        <canvas id="revenueChart"></canvas>
+
+    </div>
+
+</div>
+
+<script src="analytics.js"></script>
+
+</body>
+</html>
