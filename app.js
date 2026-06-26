@@ -68,8 +68,50 @@ if (reservationForm) {
     reservationForm.addEventListener("submit", function (e) {
 
         e.preventDefault();
+const name = document.getElementById("name").value.trim();
+const phone = document.getElementById("phone").value.trim();
+const date = document.getElementById("date").value;
+const guests = document.getElementById("guests").value;
 
+if (name.length < 3) {
+    alert("Name must contain at least 3 characters.");
+    return;
+}
+
+if (!/^[0-9]{10}$/.test(phone)) {
+    alert("Enter a valid 10-digit phone number.");
+    return;
+}
+
+const today = new Date().toISOString().split("T")[0];
+
+if (date < today) {
+    alert("Past date booking is not allowed.");
+    return;
+}
+
+if (guests < 1 || guests > 20) {
+    alert("Guests should be between 1 and 20.");
+    return;
+}
+let reservations =
+    JSON.parse(localStorage.getItem("reservations")) || [];
+
+const selectedTable =
+    localStorage.getItem("selectedTable");
+
+const alreadyBooked = reservations.find(r =>
+    r.date === document.getElementById("date").value &&
+    r.time === document.getElementById("time").value &&
+    r.table === selectedTable
+);
+
+if (alreadyBooked) {
+    alert("This table is already booked for the selected time.");
+    return;
+}
         const reservation = {
+            
 
             restaurant:
                 localStorage.getItem("restaurantName"),
